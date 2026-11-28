@@ -97,13 +97,13 @@ mismatches. The local system helpers and licenses are retained for callers that 
 | [cryptad-write-release-notes](../.agents/skills/cryptad-write-release-notes/SKILL.md) | 11,392 → 1,030 | Scope requested outputs; support hotfix/candidate sources; defer frozen-note contracts. |
 | [cryptad-writing-guides](../.agents/skills/cryptad-writing-guides/SKILL.md) | 2,655 → 1,106 | Select prose reference by task; align release-body versus changelog scope. |
 | [fix-s107-too-many-parameters](../.agents/skills/fix-s107-too-many-parameters/SKILL.md) | 8,021 → 1,435 | Reuse semantic concepts without compulsory whole-project type consolidation. |
-| [fix_file_until_green](../.agents/skills/fix_file_until_green/SKILL.md) | 4,923 → 1,290 | Focused tests/file analysis; remove automatic full-suite and provider dependencies. |
+| [fix-file-until-green](../.agents/skills/fix-file-until-green/SKILL.md) | 4,923 → 1,290 | Focused tests/file analysis; remove automatic full-suite and provider dependencies. |
 | [gh-address-comments](../.agents/skills/gh-address-comments/SKILL.md) | 1,777 → 1,122 | Address requested actionable comments without a redundant selection round. |
 | [gh-fix-ci](../.agents/skills/gh-fix-ci/SKILL.md) | 4,263 → 1,556 | Remove missing plan-skill dependency and repeat approval; verify requested fixes. |
 | [git-commit-helper](../.agents/skills/git-commit-helper/SKILL.md) | 4,372 → 882 | Message generation does not imply staging, amend, commit, or push. |
 | [git-commit-push](../.agents/skills/git-commit-push/SKILL.md) | 4,382 → 1,459 | Scope formatting; allow requested fixes; preserve unrelated staged changes. |
 | [improve-unit-test-coverage-for-current-changes](../.agents/skills/improve-unit-test-coverage-for-current-changes/SKILL.md) | 7,875 → 1,841 | Keep branch/local selection; make verification proportional; align UI metadata. |
-| [junit6-package-visibility](../.agents/skills/junit6-package-visibility/SKILL.md) | 3,598 → 940 | Keep required visibility; remove caller-rewrite and generic analyzer recipe. |
+| [unittest-remove-public](../.agents/skills/unittest-remove-public/SKILL.md) | 3,598 → 940 | Keep required visibility; remove caller-rewrite and generic analyzer recipe. |
 | [reduce-cognitive-complexity](../.agents/skills/reduce-cognitive-complexity/SKILL.md) | 4,584 → 957 | Keep measured threshold; remove mandatory refactoring itinerary/output sections. |
 | [write-javadoc](../.agents/skills/write-javadoc/SKILL.md) | 8,752 → 1,875 | Comments only; remove word quotas, log edits, hidden failures, and arbitrary cached JARs. |
 | [write-javadoc-for-new-java-files](../.agents/skills/write-javadoc-for-new-java-files/SKILL.md) | 4,726 → 1,456 | Keep deterministic helper selection; permit shared preparation with per-file checks. |

@@ -77,6 +77,14 @@ loading a subsystem's operational runbooks.
 | Codex Docker helpers and Playwright service | `cryptad-codex-docker` |
 | Branch creation; releases/hotfixes; release notes | `cryptad-start-work-branch`; `cryptad-release-workflow`; `cryptad-hotfix-workflow`; `cryptad-write-release-notes` |
 
+`.agents/skills/` is the only place skills are stored and maintained; `.claude/skills` is a
+symlink to it (`../.agents/skills`), so Claude Code and Codex read the same files. Add, edit,
+rename, or delete skills only under `.agents/skills/`; nothing needs syncing, and no copies
+or per-skill links belong in `.claude/`. Skills follow the
+[Agent Skills specification](https://agentskills.io/specification): `name` must equal the directory
+name (lowercase letters, digits, single hyphens). Keep skills tool-neutral; put tool-specific
+metadata in side files such as `agents/openai.yaml`.
+
 Use focused task skills for requested test coverage, Javadoc, refactoring, CI fixes, commits,
 and PRs. If a referenced skill/tool is unavailable, use an equivalent available capability;
 report a blocker only when its missing guidance or access is necessary. For external facts,

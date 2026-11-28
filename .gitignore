@@ -53,7 +53,11 @@ output.*
 .stfolder
 /.env
 qodana*
-/.claude
+# Claude Code: track only the skills symlink (-> ../.agents/skills; no trailing slash, since
+# a symlink is not a directory to Git) and project settings; keep local state untracked.
+/.claude/*
+!/.claude/skills
+!/.claude/settings.json
 /.gemini
 /.playwright-mcp
 /.opencode/plans
